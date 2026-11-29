@@ -97,6 +97,7 @@ const html = `<!doctype html>
 <script>try{var t=localStorage.getItem("wa-theme");document.documentElement.dataset.pref=t||"";}catch(e){}</script>
 </head>
 <body class="iso" data-theme="dark">
+<div class="splash" aria-hidden="true"><style>.splash{position:fixed;inset:0;z-index:9999;display:grid;place-content:center;justify-items:center;gap:14px;background:#0d0d0d;color:#d8d2c6;font:600 14px/1.4 "Pretendard",system-ui,sans-serif;letter-spacing:.02em;animation:sp-out .35s ease 2s forwards}@media (prefers-color-scheme:light){.splash{background:#f4f2ee;color:#3d3a35}}.sp-g{position:relative;width:34px;height:42px;border:2px solid currentColor;border-top:0;border-radius:0 0 9px 9px;overflow:hidden}.sp-g i{position:absolute;inset:auto 0 0;height:0;background:#d9a03f;animation:sp-fill 1.5s cubic-bezier(.3,.7,.4,1) .15s forwards}.splash p{margin:0}@keyframes sp-fill{to{height:68%}}@keyframes sp-out{to{opacity:0;visibility:hidden}}@media (prefers-reduced-motion:reduce){.sp-g i{animation:none;height:68%}}</style><div class="sp-g"><i></i></div><p>한 잔 말아 오는 중</p></div>
 <header class="top">
   <div class="wrap">
     <a class="home-link" href="https://bakkssi.github.io/sul-home/">← 전체 목록</a>
