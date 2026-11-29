@@ -90,7 +90,7 @@ const html = `<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>인포그래픽으로 알아보는 위스키 · 애주가 편</title>
+<title>인포그래픽으로 말아주는 위스키 · 애주가 편</title>
 <meta name="description" content="증류 컷 포인트, 캐스크와 천사의 몫, 피트 PPM, 라벨 규정과 물 타기까지. 위스키를 더 깊이 파고드는 사람을 위한 아이소메트릭 해부도.">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
 <style>${k.ISO_CSS}${read("base.css")}${read("pro.css")}</style>
@@ -99,8 +99,9 @@ const html = `<!doctype html>
 <body class="iso" data-theme="dark">
 <header class="top">
   <div class="wrap">
+    <a class="home-link" href="https://bakkssi.github.io/sul-home/">← 전체 목록</a>
     <p class="eyebrow">WHISKY ANATOMY · CONNOISSEUR EDITION</p>
-    <h1>인포그래픽으로 알아보는 <em>위스키</em> · 애주가 편</h1>
+    <h1>인포그래픽으로 말아주는 <em>위스키</em> · 애주가 편</h1>
     <p class="lede">증류 컷, 숙성 통과 기후, 피트 수치, 라벨 규정과 물 타기를 수치와 함께 정리했어요. <a class="lede-link" href="https://bakkssi.github.io/whisky-anatomy/">입문 편 보기 →</a></p>
     <button class="theme" type="button" aria-label="밝은/어두운 테마 바꾸기"><span class="theme-sun">☀</span><span class="theme-moon">☾</span></button>
   </div>

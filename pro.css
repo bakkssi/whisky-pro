@@ -156,3 +156,6 @@
 }
 
 
+
+.home-link{display:inline-block;margin:0 0 14px;font-size:13px;font-weight:600;text-decoration:none;color:var(--anatomy-muted)}
+.home-link:hover{color:var(--amber)}
