@@ -1,6 +1,6 @@
 # 인포그래픽으로 말아주는 위스키 · 애주가 편
 
-위스키를 조금 더 깊이 보고 싶은 사람을 위한 아이소메트릭 인포그래픽 페이지입니다. 입문 편은 [whisky-anatomy](https://bakkssi.github.io/whisky-anatomy/)에 있습니다.
+위스키를 조금 더 깊이 보고 싶은 사람을 위한 아이소메트릭 인포그래픽 페이지입니다. 입문 편은 [whisky](https://bakkssi.github.io/whisky/)에 있습니다.
 
 | 화면 | 그림 | 바꿔 볼 수 있는 것 |
 |---|---|---|
